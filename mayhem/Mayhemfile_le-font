@@ -1,0 +1,9 @@
+project: savantenvs/island
+target: le-font
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/le-font/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_le_font
+    libfuzzer: true
+    timeout: 10

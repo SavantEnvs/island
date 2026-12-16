@@ -1,0 +1,9 @@
+project: savantenvs/island
+target: le-2d-encoder
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/le-2d-encoder/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_le_2d_encoder
+    libfuzzer: true
+    timeout: 10

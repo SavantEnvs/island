@@ -1,0 +1,1 @@
+{"speed":{"type":"Float","value":"2.5","min_value":"0","max_value":"10"},"count":{"type":"U32","value":"7","min_value":"0","max_value":"100"},"off":{"type":"I32","value":"-3","min_value":"-10","max_value":"10"},"on":{"type":"Bool","value":"True","min_value":"False","max_value":"True"}}

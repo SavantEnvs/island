@@ -1,0 +1,9 @@
+project: savantenvs/island
+target: le-tessellator
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/le-tessellator/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_le_tessellator
+    libfuzzer: true
+    timeout: 10

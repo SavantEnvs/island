@@ -1,0 +1,5 @@
+# Build outputs; never needed by the image build (mayhem/build.sh recreates them).
+/build
+/fuzz_*
+/island_kat
+/ctrf-report.json

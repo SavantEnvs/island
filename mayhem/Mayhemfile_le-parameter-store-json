@@ -1,0 +1,9 @@
+project: savantenvs/island
+target: le-parameter-store-json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/le-parameter-store-json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_le_parameter_store_json
+    libfuzzer: true
+    timeout: 10

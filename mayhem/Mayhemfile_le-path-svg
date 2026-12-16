@@ -1,0 +1,9 @@
+project: savantenvs/island
+target: le-path-svg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/le-path-svg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_le_path_svg
+    libfuzzer: true
+    timeout: 10
